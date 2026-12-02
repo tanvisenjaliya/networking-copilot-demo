@@ -1,0 +1,50 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html,
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "SF Pro Display", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    overscroll-behavior: none;
+  }
+}
+
+/* Hide scrollbars cleanly in mobile mock */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Shimmer skeleton animation */
+@keyframes shimmer {
+  0% {
+    background-position: -400px 0;
+  }
+  100% {
+    background-position: 400px 0;
+  }
+}
+
+.shimmer-bg {
+  background: linear-gradient(90deg, #edeae4 25%, #f7f5f2 50%, #edeae4 75%);
+  background-size: 800px 100%;
+  animation: shimmer 1.2s infinite linear;
+}
+
+/* Subtle AI gradient border */
+.ai-gradient-border {
+  position: relative;
+  background: linear-gradient(#ffffff, #ffffff) padding-box,
+    linear-gradient(135deg, #0A66C2 0%, #6366F1 55%, #8B5CF6 100%) border-box;
+  border: 1.5px solid transparent;
+}
+
+.ai-gradient-bg {
+  background: linear-gradient(135deg, rgba(10, 102, 194, 0.08) 0%, rgba(139, 92, 246, 0.08) 100%);
+}
